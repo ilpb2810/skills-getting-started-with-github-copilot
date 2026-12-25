@@ -20,6 +20,9 @@ app.mount("/static", StaticFiles(directory=os.path.join(Path(__file__).parent,
           "static")), name="static")
 
 # In-memory activity database
+# This is a simple dictionary to store activity information. 
+# In a real application, this would likely be replaced with a database.  
+
 activities = {
     "Chess Club": {
         "description": "Learn strategies and compete in chess tournaments",
